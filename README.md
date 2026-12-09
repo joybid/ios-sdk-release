@@ -1,6 +1,6 @@
 # JoyBidSDK
 
-当前版本：`0.3.0`
+当前版本：`0.3.1`
 
 > 薄仓 + CDN 按需分发。CocoaPods 请用 Spec Repo；本仓仅 SPM。
 
@@ -10,7 +10,7 @@
 source 'https://cdn.cocoapods.org/'
 source 'https://github.com/hehesdk/ios-sdk-specs.git'
 
-pod 'JoyBidAdMobAdapter', '0.3.0'
+pod 'JoyBidAdMobAdapter', '0.3.1'
 ```
 
 废弃：`pod 'JoyBidAdSDK/AdMob'`（整包，非真正按需）。
