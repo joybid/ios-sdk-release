@@ -1,5 +1,5 @@
 releases/*.zip
-HeheSDK.xcframework/
+JoyBidSDK.xcframework/
 adapters/
 .DS_Store
 .swiftpm/xcode/package.xcworkspace/xcuserdata/
