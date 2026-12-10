@@ -18,28 +18,28 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "JoyBidSDK",
-            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidSDK-0.3.1.xcframework.zip",
-            checksum: "2ab205a075a17c5ae46deed6269a7a0f015d861221e2254458ff33526c91bb5a"
+            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidSDK-0.3.2.xcframework.zip",
+            checksum: "65327fe399909256bfe5e5977e8dce249f3739dc4bbdda5a92e0e0f1741f2627"
         ),
         .binaryTarget(
             name: "JoyBidAdMobAdapter",
-            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidAdMobAdapter-0.3.1.xcframework.zip",
-            checksum: "1d3ce8575ef55dea24a3c56680e5e6440a175394433479f40adeef69e73c9c4c"
+            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidAdMobAdapter-0.3.2.xcframework.zip",
+            checksum: "7daded39c78ee11909819d388612e18816c1c1149854a9596141265f14373036"
         ),
         .binaryTarget(
             name: "JoyBidMaxAdapter",
-            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidMaxAdapter-0.3.1.xcframework.zip",
-            checksum: "159e559302c8bda2723d6128800628f96dd9b8c4e0adca93b48fb0c8498e1777"
+            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidMaxAdapter-0.3.2.xcframework.zip",
+            checksum: "e736401bc69ad8f06ea83b4853efaa2c7fa93859115fca3802c8c950bc1854be"
         ),
         .binaryTarget(
             name: "JoyBidTopOnAdapter",
-            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidTopOnAdapter-0.3.1.xcframework.zip",
-            checksum: "717f7b50e4c2d96d8a5e4f876cb02b375ff4e4c46eb1bb91e409751567eb4e14"
+            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidTopOnAdapter-0.3.2.xcframework.zip",
+            checksum: "bbf615c11da6b47aa900e76020929ef803a614cc27eb3072ccedbb01c4c77d43"
         ),
         .binaryTarget(
             name: "JoyBidTradPlusAdapter",
-            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidTradPlusAdapter-0.3.1.xcframework.zip",
-            checksum: "a010bc14475dc5a7ba30983ec4f0c970a26aed4dafc8138da683a35752c16f28"
+            url: "https://res.wooymoon.com/sdk/release/ios/JoyBidTradPlusAdapter-0.3.2.xcframework.zip",
+            checksum: "e957ee2d8c70823cec4310ce93495c4f70d9157b3c74ae22a257cff5e615c46b"
         ),
     ]
 )
