@@ -8,7 +8,7 @@
 
 ```ruby
 source 'https://cdn.cocoapods.org/'
-source 'https://github.com/hehesdk/ios-sdk-specs.git'
+source 'https://github.com/joybid/ios-sdk-specs.git'
 
 pod 'JoyBidAdMobAdapter', '0.3.1'
 ```
@@ -18,7 +18,7 @@ pod 'JoyBidAdMobAdapter', '0.3.1'
 ## SPM
 
 ```
-https://github.com/hehesdk/ios-sdk-release
+https://github.com/joybid/ios-sdk-release
 ```
 
 只勾选一个 Adapter Product（已含 Core）。
